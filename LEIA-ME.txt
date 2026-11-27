@@ -1,0 +1,21 @@
+BARCODE CAIXA · APP PARA IPAD / IPHONE / ANDROID (fora do navegador)
+
+O QUE É
+Esta pasta é a app completa. Funciona sem internet depois da primeira abertura e fica com o ícone BarCode no ecrã principal, em ecrã inteiro, sem a barra do navegador.
+
+COMO INSTALAR (uma vez, com internet)
+1. Põe esta pasta num site com HTTPS. A forma mais simples e gratuita:
+   - Netlify: entra em app.netlify.com/drop e arrasta a pasta inteira para lá. Recebes um endereço https://....netlify.app
+   - (ou GitHub Pages, ou o alojamento que já usas)
+2. No iPad ou iPhone, abre esse endereço no Safari.
+3. Toca em Partilhar (quadrado com seta) > Adicionar ao ecrã principal > Adicionar.
+4. No Android (Chrome): menu ⋮ > Instalar app / Adicionar ao ecrã principal.
+5. Abre a app pelo ícone. Daí em diante funciona também sem internet.
+
+GUARDAR PDF
+No Relatório, toca em Guardar PDF (ou CSV / texto). No iPad o PDF abre numa janela; toca em Partilhar para guardar em Ficheiros ou enviar por WhatsApp. O PDF é gerado dentro da app e não precisa de internet.
+
+NOTAS
+- Os pedidos ficam guardados só no aparelho onde a app é usada. Cada iPad tem os seus. No fim do dia, guarda o PDF/CSV do relatório.
+- Se abrires o ficheiro index.html directamente do computador, a app também funciona, mas sem o ícone de instalação nem uso offline.
+- O Service Worker (uso offline) só funciona em endereços https://.
